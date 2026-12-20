@@ -1,0 +1,4 @@
+interface:
+  display_name: "Programmatic SEO"
+  short_description: "Evidence-led client Programmatic SEO"
+  default_prompt: "Use $seo-programmatic to plan and verify an authorized client SEO task."

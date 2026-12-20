@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Search, AEO and GEO"
+  short_description: "Evidence-led client AI Search, AEO and GEO"
+  default_prompt: "Use $seo-ai-search to plan and verify an authorized client SEO task."

@@ -1,0 +1,30 @@
+# Source register (desk review 2026-12-19)
+
+- **Google Search Essentials** — https://developers.google.com/search/docs/essentials — Eligibility and baseline practices; no guarantee of indexation.
+- **Google people-first content and E-E-A-T** — https://developers.google.com/search/docs/fundamentals/creating-helpful-content — Use helpfulness, expertise, evidence and trust; not a numerical ranking score.
+- **Google technical requirements** — https://developers.google.com/search/docs/essentials/technical — Access, HTTP response and indexable content.
+- **Google web spam policies** — https://developers.google.com/search/docs/essentials/spam-policies — Check scaled abuse, doorway, paid links and manipulation.
+- **Google canonicalization** — https://developers.google.com/search/docs/crawling-indexing/canonicalization — Compare declared canonical and duplicate selection signals.
+- **Google sitemap guide** — https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview — Use verified URL inventory; no indexing guarantee.
+- **Core Web Vitals** — https://web.dev/articles/vitals — Separate field LCP, INP and CLS from lab diagnostics.
+- **Google Business Profile guidelines** — https://support.google.com/business/answer/3038177 — Real business names, eligibility and location accuracy.
+- **Google local ranking tips** — https://support.google.com/business/answer/7091 — Interpret relevance, distance and prominence without guarantees.
+- **Google generative AI optimization guide** — https://developers.google.com/search/docs/fundamentals/ai-optimization-guide — Use current official guidance instead of special markup myths.
+- **Google localized versions** — https://developers.google.com/search/docs/specialty/international/localized-versions — Check locale annotation and reciprocal equivalence.
+- **Google structured data policies** — https://developers.google.com/search/docs/appearance/structured-data/sd-policies — Markup must match visible content and eligibility rules.
+- **Google merchant listing structured data** — https://developers.google.com/search/docs/appearance/structured-data/merchant-listing — Review product and offer requirements.
+- **Google ecommerce SEO** — https://developers.google.com/search/docs/specialty/ecommerce — Architecture and discovery of shopping content.
+- **Search Console API reference** — https://developers.google.com/webmaster-tools/v1/api_reference_index — Confirm actual endpoints, permission and limits.
+- **Analytics Data API** — https://developers.google.com/analytics/devguides/reporting/data/v1 — Verify reporting dimensions, metrics and quotas.
+- **ABA Model Rule 7.1** — https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_7_1_communication_concerning_a_lawyer_s_services/ — US model guidance only; verify controlling local law/rules.
+- **MedlinePlus evaluating health information** — https://medlineplus.gov/evaluatinghealthinformation.html — Medical source appraisal; use current clinical sources and review.
+- **Investor.gov** — https://www.investor.gov/ — US investor education starting point; verify applicable regulator.
+- **FTC reviews and testimonials rule Q&A** — https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers — US consumer endorsement rules; confirm local law.
+- **Cloudflare developer docs** — https://developers.cloudflare.com/ — Consult provider-specific configuration and security docs.
+- **WordPress developer docs** — https://developer.wordpress.org/ — Use supported API and version-specific hooks.
+- **Next.js documentation** — https://nextjs.org/docs — Use actual framework version docs and test build.
+- **Scrapy repository** — https://github.com/scrapy/scrapy — BSD-3-Clause; candidate for permitted, capped crawling.
+- **Lighthouse repository** — https://github.com/GoogleChrome/lighthouse — Apache-2.0; lab auditing and diagnostic checks.
+- **Playwright repository** — https://github.com/microsoft/playwright — Apache-2.0; permitted browser rendering and release tests.
+- **Schema.org repository** — https://github.com/schemaorg/schemaorg — Apache-2.0 repository; vocabulary source; check relevant content terms.
+- **Google API Python client** — https://github.com/googleapis/google-api-python-client — Apache-2.0; optional authorized API client.

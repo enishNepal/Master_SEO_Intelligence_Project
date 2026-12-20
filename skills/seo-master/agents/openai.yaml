@@ -1,0 +1,4 @@
+interface:
+  display_name: "Master SEO Orchestrator"
+  short_description: "Evidence-led Master SEO Orchestrator"
+  default_prompt: "Use $seo-master to plan and verify an authorized client SEO task."

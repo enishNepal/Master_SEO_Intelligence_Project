@@ -1,0 +1,4 @@
+interface:
+  display_name: "Travel and Tourism SEO"
+  short_description: "Evidence-led client Travel and Tourism SEO"
+  default_prompt: "Use $seo-travel to plan and verify an authorized client SEO task."

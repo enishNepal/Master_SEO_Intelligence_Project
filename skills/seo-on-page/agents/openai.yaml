@@ -1,0 +1,4 @@
+interface:
+  display_name: "On-page SEO"
+  short_description: "Evidence-led client On-page SEO"
+  default_prompt: "Use $seo-on-page to plan and verify an authorized client SEO task."

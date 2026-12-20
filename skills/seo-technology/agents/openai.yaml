@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technology and SaaS SEO"
+  short_description: "Evidence-led client Technology and SaaS SEO"
+  default_prompt: "Use $seo-technology to plan and verify an authorized client SEO task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Semantic and Entity SEO"
+  short_description: "Evidence-led client Semantic and Entity SEO"
+  default_prompt: "Use $seo-semantic to plan and verify an authorized client SEO task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Evidence and Quality Assurance"
+  short_description: "Evidence-led client SEO Evidence and Quality Assurance"
+  default_prompt: "Use $seo-quality-assurance to plan and verify an authorized client SEO task."

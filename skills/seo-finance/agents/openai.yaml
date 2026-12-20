@@ -1,0 +1,4 @@
+interface:
+  display_name: "Finance and Investment SEO"
+  short_description: "Evidence-led client Finance and Investment SEO"
+  default_prompt: "Use $seo-finance to plan and verify an authorized client SEO task."

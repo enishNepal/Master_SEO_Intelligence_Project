@@ -1,0 +1,4 @@
+interface:
+  display_name: "E-commerce SEO"
+  short_description: "Evidence-led client E-commerce SEO"
+  default_prompt: "Use $seo-ecommerce to plan and verify an authorized client SEO task."

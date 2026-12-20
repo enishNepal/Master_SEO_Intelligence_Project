@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B Industry SEO"
+  short_description: "Evidence-led client B2B Industry SEO"
+  default_prompt: "Use $seo-b2b to plan and verify an authorized client SEO task."

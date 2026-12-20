@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Development"
+  short_description: "Evidence-led client SEO Development"
+  default_prompt: "Use $seo-development to plan and verify an authorized client SEO task."

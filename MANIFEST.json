@@ -1,0 +1,682 @@
+[
+  {
+    "skill": "seo-master",
+    "path": "SKILL.md",
+    "sha256": "6d29eafd1de69c4b172520b350010a1c3fb0ac549966c8b615526cd31e44f9bb"
+  },
+  {
+    "skill": "seo-master",
+    "path": "agents/openai.yaml",
+    "sha256": "c29f68550ef5909419b7f538394c7993a207208482345e9e072a6fdef22c70a8"
+  },
+  {
+    "skill": "seo-master",
+    "path": "assets/client-intake.md",
+    "sha256": "6eb1044f4df9065321b447fec113c0d7046fa1043915a6626a627aef4d4eafa5"
+  },
+  {
+    "skill": "seo-master",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-master",
+    "path": "assets/handoff.md",
+    "sha256": "89dfd8c4f275527a28b40d4ea209070b4b695d830576688482338d0d8435f6bf"
+  },
+  {
+    "skill": "seo-master",
+    "path": "references/routing.md",
+    "sha256": "aa073f06fda153432967420c2e281a0b0f087024521c4d721f01e19b048a61ec"
+  },
+  {
+    "skill": "seo-master",
+    "path": "references/sources.md",
+    "sha256": "17dae2932faa363baf753e5e68f7833b7f19a4b2ee17cb763ff22ca835c5bd11"
+  },
+  {
+    "skill": "seo-master",
+    "path": "references/tools.md",
+    "sha256": "6f4d3756ccbc4b2ff7f700a6ce974a76639d598f8dc26e1fbb8178038b8e7358"
+  },
+  {
+    "skill": "seo-technical",
+    "path": "SKILL.md",
+    "sha256": "297dabec5f6c05db2275e192ea63481710eed9c55716c2693d8aae8639ef9d5d"
+  },
+  {
+    "skill": "seo-technical",
+    "path": "agents/openai.yaml",
+    "sha256": "3b15d0b9168e52b12ec44afb09ea59f494069b44afad14b320ddec09c30a2656"
+  },
+  {
+    "skill": "seo-technical",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-technical",
+    "path": "assets/handoff.md",
+    "sha256": "2e1df8c8631c753c3ab05d874f3d6c0601c8faa3498eed3bb40ad22bc6c23ccd"
+  },
+  {
+    "skill": "seo-technical",
+    "path": "references/sources.md",
+    "sha256": "c31affc628e7b518c10c734f7e58c09b90ff4ed6114409e64f71c945385d0904"
+  },
+  {
+    "skill": "seo-technical",
+    "path": "scripts/sitemap_inventory.py",
+    "sha256": "ceab247d651360e81cea7fbab7ed9143351018972cdef999663a1a92e9ee658b"
+  },
+  {
+    "skill": "seo-on-page",
+    "path": "SKILL.md",
+    "sha256": "f8b9db9cd5bf72c5a375fba3be5875893b8894ef7e5196a3f297a83c4a8fd64d"
+  },
+  {
+    "skill": "seo-on-page",
+    "path": "agents/openai.yaml",
+    "sha256": "8e422fccaf52694db5a5659b458739a25d3ca07603f4181574711f90f4d8c955"
+  },
+  {
+    "skill": "seo-on-page",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-on-page",
+    "path": "assets/handoff.md",
+    "sha256": "7eefed3fcb86ace1905a0f2d06c6607979d13c56dc8a050ac238ae094cbf1e70"
+  },
+  {
+    "skill": "seo-on-page",
+    "path": "references/sources.md",
+    "sha256": "db1c58f37d39d8010ed8f6985f1f6af4b46c36f1979ca8a994692279c4190365"
+  },
+  {
+    "skill": "seo-off-page",
+    "path": "SKILL.md",
+    "sha256": "ceac8d136285f6ed442072be2abcc5a0773950390aa55d8a1c2e37b23dd89327"
+  },
+  {
+    "skill": "seo-off-page",
+    "path": "agents/openai.yaml",
+    "sha256": "4f919299082b12ce96083ef8e846db5163d44dfbd283c02588db332963fc67f1"
+  },
+  {
+    "skill": "seo-off-page",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-off-page",
+    "path": "assets/handoff.md",
+    "sha256": "23c5c8e268e13fdd32dd29070cc74cd3b032ed75bc1da18c0be9a10b2c8a7a36"
+  },
+  {
+    "skill": "seo-off-page",
+    "path": "references/sources.md",
+    "sha256": "8e662daa4c175df0d9da001843ace2ffa0e0074aa803b2de1b89043d88ca72df"
+  },
+  {
+    "skill": "seo-local",
+    "path": "SKILL.md",
+    "sha256": "33ac9ce10f863b2eff153e678e4288d87752e35c42af48b993f68c3b19838aa6"
+  },
+  {
+    "skill": "seo-local",
+    "path": "agents/openai.yaml",
+    "sha256": "0abfc41c9813a80a7da150204f7cec7cc0d689a1308f1663962f7c30efc2c77e"
+  },
+  {
+    "skill": "seo-local",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-local",
+    "path": "assets/handoff.md",
+    "sha256": "8fd5597c2d32c5ed433438c84c0e3608efdaea9faaf2fdf78987c0facac5a61e"
+  },
+  {
+    "skill": "seo-local",
+    "path": "references/sources.md",
+    "sha256": "4d929d68637cbd2013c6269a602633e8366300e19a05d6d430607a900a67b635"
+  },
+  {
+    "skill": "seo-ai-search",
+    "path": "SKILL.md",
+    "sha256": "5771adc7fead7a104e48c2c960d0060a6e059a65f7183dd081cb1a2af1988c96"
+  },
+  {
+    "skill": "seo-ai-search",
+    "path": "agents/openai.yaml",
+    "sha256": "f02541c0699b54b068f2185b752a52217775e7c116c87f1d493616509b48f99b"
+  },
+  {
+    "skill": "seo-ai-search",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-ai-search",
+    "path": "assets/handoff.md",
+    "sha256": "e889a22e58b2fc042b334ece496344cab09f76a81e1202b19922184fcdc7064d"
+  },
+  {
+    "skill": "seo-ai-search",
+    "path": "references/sources.md",
+    "sha256": "d5b0356e4f3e40040216e2228a4f025b4cc11334e39dcb719131dd2ea5844128"
+  },
+  {
+    "skill": "seo-semantic",
+    "path": "SKILL.md",
+    "sha256": "6c79678099234d053e88929fda7231165c6cffc470aaeca57cc7051962c0a42c"
+  },
+  {
+    "skill": "seo-semantic",
+    "path": "agents/openai.yaml",
+    "sha256": "2f653171d0fcb01b9be5f4f522c234998bc7276e7fe701c02d9230dbc47ba8fd"
+  },
+  {
+    "skill": "seo-semantic",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-semantic",
+    "path": "assets/handoff.md",
+    "sha256": "caafdcb7eb70f1512dbd70106d806b47998fcf64a76ab87e47757b8770fc0d21"
+  },
+  {
+    "skill": "seo-semantic",
+    "path": "references/sources.md",
+    "sha256": "84476b97e44fa64a8ca7f30b3db4e8ccf15e1b4e85197340d5beab699d8ee7d0"
+  },
+  {
+    "skill": "seo-international",
+    "path": "SKILL.md",
+    "sha256": "db2c16534663988ce07ec6bdd9df1ab8fb04949698726a99eae618aad53bd238"
+  },
+  {
+    "skill": "seo-international",
+    "path": "agents/openai.yaml",
+    "sha256": "275da528d9a3338d2a035555bb8b7fde6e8bf66baf1d937e9d2ec1955c0408d2"
+  },
+  {
+    "skill": "seo-international",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-international",
+    "path": "assets/handoff.md",
+    "sha256": "aac90b93234d6edef8cac329e7fe30a070297c4f21757fa784e83629309f4def"
+  },
+  {
+    "skill": "seo-international",
+    "path": "references/sources.md",
+    "sha256": "b4e3056309c2efc3c33846b4c5702d954e51b905bff428970ecf72610f1ff507"
+  },
+  {
+    "skill": "seo-structured-data",
+    "path": "SKILL.md",
+    "sha256": "4266af3071deaab4b8dd2526aced22064aea3820e8027d4a15472b8230ec16c1"
+  },
+  {
+    "skill": "seo-structured-data",
+    "path": "agents/openai.yaml",
+    "sha256": "5c231225ee5dc98ea108ff442fa24523fbeee2a09a86fdd9a08993a6749e9959"
+  },
+  {
+    "skill": "seo-structured-data",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-structured-data",
+    "path": "assets/handoff.md",
+    "sha256": "93caa69b4fe728e22c688410c3c214a4e2a1d3806623fcfd50464c5ce4bedbc6"
+  },
+  {
+    "skill": "seo-structured-data",
+    "path": "references/sources.md",
+    "sha256": "e292d57508e62baa9f9c26abba38e4ac2215e3d428641f322f14b3bae9bf7d0a"
+  },
+  {
+    "skill": "seo-programmatic",
+    "path": "SKILL.md",
+    "sha256": "aad0da3947bdd21bc427815dde023bd7fc49a3998b23c79fa13c37c244fff17f"
+  },
+  {
+    "skill": "seo-programmatic",
+    "path": "agents/openai.yaml",
+    "sha256": "03aca7be2b7f5cf6a168f419eb1d7da05a539b947b62a0d688379143e52c2c5c"
+  },
+  {
+    "skill": "seo-programmatic",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-programmatic",
+    "path": "assets/handoff.md",
+    "sha256": "8931b844bf9265faaaa07198ad3e4e0fa63ef15766332b8f1eaf60785f375bc3"
+  },
+  {
+    "skill": "seo-programmatic",
+    "path": "references/sources.md",
+    "sha256": "0e4204f015d12fee0bac24901b5e014b039f73d8caeda9a318e2ac26a5866b65"
+  },
+  {
+    "skill": "seo-ecommerce",
+    "path": "SKILL.md",
+    "sha256": "ae9647e4a5b538611d531cfae8c67a43159ea0264f067c4a6ba0bde1293246c2"
+  },
+  {
+    "skill": "seo-ecommerce",
+    "path": "agents/openai.yaml",
+    "sha256": "6413008368cd78bad0b3d5374d94dcfe2bb892bb205e3222f553409857484c06"
+  },
+  {
+    "skill": "seo-ecommerce",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-ecommerce",
+    "path": "assets/handoff.md",
+    "sha256": "559b9cb4f235a04736d086156440256411a3d1dbb19e4957d9f5385c4de43a22"
+  },
+  {
+    "skill": "seo-ecommerce",
+    "path": "references/sources.md",
+    "sha256": "d31336f5727ad09a044f96bc988a74db912cb3a5d34114671866b689806387d3"
+  },
+  {
+    "skill": "seo-analytics",
+    "path": "SKILL.md",
+    "sha256": "e795190cee4f150fed305f26495f5d758e73636dd5b83eebbe4a8aec662fae26"
+  },
+  {
+    "skill": "seo-analytics",
+    "path": "agents/openai.yaml",
+    "sha256": "9a222bcc0ddb5ace9e1440ec636117e31eefaaf024f644070200317bed4efe83"
+  },
+  {
+    "skill": "seo-analytics",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-analytics",
+    "path": "assets/handoff.md",
+    "sha256": "94ee78c934701f669f777187545df38f02589f01a45f064d0bf86cd881f6d81d"
+  },
+  {
+    "skill": "seo-analytics",
+    "path": "references/sources.md",
+    "sha256": "a8de66aa9ba0318e13b39bc960d7da0e20d7b64497f6e2c73e2c6755f6aa8243"
+  },
+  {
+    "skill": "seo-analytics",
+    "path": "scripts/aggregate_gsc.py",
+    "sha256": "d49e5999db5e752de37724cc2d97c9f767414f1ee4f4ee0bdcb42859c8289beb"
+  },
+  {
+    "skill": "seo-development",
+    "path": "SKILL.md",
+    "sha256": "c8b71b7348de472d7312e05082cf88c174df7438f785ccdba5ee16bba1c34115"
+  },
+  {
+    "skill": "seo-development",
+    "path": "agents/openai.yaml",
+    "sha256": "841cee07073bf66956480b8fdebed11b6b3646f3dfbc58c369e3c3a0a2ae7ffa"
+  },
+  {
+    "skill": "seo-development",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-development",
+    "path": "assets/handoff.md",
+    "sha256": "72a93f09e2630069172fa8686a3049b1a8e4f892cd7f4e33a7c4ac5760d4c76f"
+  },
+  {
+    "skill": "seo-development",
+    "path": "references/sources.md",
+    "sha256": "5cd18f9c953afc708b4d93c6c3b720c55cd3558b392935ef88cf672c800d4023"
+  },
+  {
+    "skill": "seo-automation",
+    "path": "SKILL.md",
+    "sha256": "aaab9a035c4f02f1f326ebb57ba7b7d72ac31ddd8319b51a48ab1f579c2f5f93"
+  },
+  {
+    "skill": "seo-automation",
+    "path": "agents/openai.yaml",
+    "sha256": "bcfd3235f4bdb402f6e12a694e52e1154caa3f713af77d714df9eb15454e37cb"
+  },
+  {
+    "skill": "seo-automation",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-automation",
+    "path": "assets/handoff.md",
+    "sha256": "fb300c232a42f839ef6ef6fec21cdb95c0a0f49ff985fdd43cea06a0477b81b3"
+  },
+  {
+    "skill": "seo-automation",
+    "path": "references/sources.md",
+    "sha256": "107ec5676eff4286d6d181be46d147a69986c60b2fa67952c3f5c01efc7f4b6e"
+  },
+  {
+    "skill": "seo-quality-assurance",
+    "path": "SKILL.md",
+    "sha256": "369871b3ae816c8631b7a18789712eef7aa94b7f858c17bfc1c4ff8c6321e57b"
+  },
+  {
+    "skill": "seo-quality-assurance",
+    "path": "agents/openai.yaml",
+    "sha256": "b1862bfc0ec30680884568660b4036ad0196d536569de680e2e4b0fb37d5f6ce"
+  },
+  {
+    "skill": "seo-quality-assurance",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-quality-assurance",
+    "path": "assets/handoff.md",
+    "sha256": "42a982f84241b07b4ae892ad31a17b08b371bc9c07d048375d284f09d50022ac"
+  },
+  {
+    "skill": "seo-quality-assurance",
+    "path": "references/sources.md",
+    "sha256": "676bfa443ee51f0dd51bf8c96bd29ee62758de3fd36069f1e7fcdbf6970dd5f0"
+  },
+  {
+    "skill": "seo-quality-assurance",
+    "path": "scripts/check_evidence.py",
+    "sha256": "eb85c6434d80e2c3e29420902a4348fd095f556bd090dc430c40349730041b0c"
+  },
+  {
+    "skill": "seo-legal",
+    "path": "SKILL.md",
+    "sha256": "39f35aaa373ad870936fe5fcf878a963504b25b8571aca0b204b5168a8d3df8b"
+  },
+  {
+    "skill": "seo-legal",
+    "path": "agents/openai.yaml",
+    "sha256": "7ef3a07e4a60e205a6704b2094f1aacb50b4a08ab17db47179308256bd53bfea"
+  },
+  {
+    "skill": "seo-legal",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-legal",
+    "path": "assets/handoff.md",
+    "sha256": "e440d9a6e7e368c6bd8e82d0e9b6f60ef50c29ca57b95cd649342283cc7eceea"
+  },
+  {
+    "skill": "seo-legal",
+    "path": "references/sources.md",
+    "sha256": "5048932dfc0ee70d872db421e004ba658ba1b867e12a274852202398e8334855"
+  },
+  {
+    "skill": "seo-health",
+    "path": "SKILL.md",
+    "sha256": "6ae9d2de4caebd375f7bde858ae2d41d1b819f0b6f21050f8382045fda8ccb5a"
+  },
+  {
+    "skill": "seo-health",
+    "path": "agents/openai.yaml",
+    "sha256": "039bba68bb6f7142f1a0e6a581c1fb704773c277593e247897e71ab33038e133"
+  },
+  {
+    "skill": "seo-health",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-health",
+    "path": "assets/handoff.md",
+    "sha256": "ae707219954b95ea13798f51d5e9b014f974d3400f96066bfe690f3ff7441283"
+  },
+  {
+    "skill": "seo-health",
+    "path": "references/sources.md",
+    "sha256": "ea15fa98409568a362c5e19cf43999df12662f3cf45d83be55181a709864a7b7"
+  },
+  {
+    "skill": "seo-finance",
+    "path": "SKILL.md",
+    "sha256": "77dde5df6ae92398f59f807a2faec2b82394cc05591e7fffd516e497163b652b"
+  },
+  {
+    "skill": "seo-finance",
+    "path": "agents/openai.yaml",
+    "sha256": "238791f250b6481214f75a9f720afad26098ab62dc71808195570a4bf4258a4f"
+  },
+  {
+    "skill": "seo-finance",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-finance",
+    "path": "assets/handoff.md",
+    "sha256": "3d4286dc02fcf19456ca43b7995e0da95059e4c82fd4f4b38c9372f16fd89871"
+  },
+  {
+    "skill": "seo-finance",
+    "path": "references/sources.md",
+    "sha256": "514dd1cfcc04f6fe5f61df4770efc2baf74796131ba8ea031e41b2e0339a3cc2"
+  },
+  {
+    "skill": "seo-technology",
+    "path": "SKILL.md",
+    "sha256": "951f263fae112111d2b47f34de00cde621d82c7a5409849999965c1c6a48fc0a"
+  },
+  {
+    "skill": "seo-technology",
+    "path": "agents/openai.yaml",
+    "sha256": "815520de99fd308f8693ce3ccbdd7382773dda3accedd9b58db74e6b7b9c19d2"
+  },
+  {
+    "skill": "seo-technology",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-technology",
+    "path": "assets/handoff.md",
+    "sha256": "0ddd5a572948a1c456c4b2c7a3d42bfe18708933d68b5828f5bdf7fe83e4bda6"
+  },
+  {
+    "skill": "seo-technology",
+    "path": "references/sources.md",
+    "sha256": "64efa9d5d061dd4b29dcd757aec91bc064dae9b8e32c71e3609f94646196c984"
+  },
+  {
+    "skill": "seo-education",
+    "path": "SKILL.md",
+    "sha256": "e0bc19c8022e6c9788e127cf710a038641718caded08b7a84cd2c0cc8295f55c"
+  },
+  {
+    "skill": "seo-education",
+    "path": "agents/openai.yaml",
+    "sha256": "30cb67443fa667471e252b653fc4c8b828cfd022d7d7ea02dced5797064a707a"
+  },
+  {
+    "skill": "seo-education",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-education",
+    "path": "assets/handoff.md",
+    "sha256": "a859fe0bb595c2efac78009b2c72b47054ad7e4e0b1b5699b2548a117d5771fc"
+  },
+  {
+    "skill": "seo-education",
+    "path": "references/sources.md",
+    "sha256": "488aeea601849d157025d49f6ba685460aac3ea4ec13035dee25f42892dadb68"
+  },
+  {
+    "skill": "seo-travel",
+    "path": "SKILL.md",
+    "sha256": "db213f784f358d875a462e37916cc6a5e5fa3ae52ce52fcfef506ae2adfe9627"
+  },
+  {
+    "skill": "seo-travel",
+    "path": "agents/openai.yaml",
+    "sha256": "ce623c5bc9b561dcbb63c009c8cb1164193a879a55b3044a655b820f31a45d09"
+  },
+  {
+    "skill": "seo-travel",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-travel",
+    "path": "assets/handoff.md",
+    "sha256": "d1fe1c1bb4279b73be83e280c9b2ea1d36f5f11aca54b0540f6b62fd3a0161c0"
+  },
+  {
+    "skill": "seo-travel",
+    "path": "references/sources.md",
+    "sha256": "7c67e94333c573bccaea27ae3aa66b8c5f860816f113572b14f1b02d1bbca024"
+  },
+  {
+    "skill": "seo-real-estate",
+    "path": "SKILL.md",
+    "sha256": "c565f59bb168103be44b81d07d1ef540d391c932f3b36e18c82fef155149321c"
+  },
+  {
+    "skill": "seo-real-estate",
+    "path": "agents/openai.yaml",
+    "sha256": "88bb9e59cfe8b604349fae0d70728401e98d4813affd118276cca08fca594b3d"
+  },
+  {
+    "skill": "seo-real-estate",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-real-estate",
+    "path": "assets/handoff.md",
+    "sha256": "17b71b274e7a93ca9d820983872bc5fdab422663ce143cffcce34943013ac84f"
+  },
+  {
+    "skill": "seo-real-estate",
+    "path": "references/sources.md",
+    "sha256": "8b538dff73bdd37388e9262c939d49fc1a7c1121cc808ec6a5533a95e885c9f3"
+  },
+  {
+    "skill": "seo-insurance",
+    "path": "SKILL.md",
+    "sha256": "ce98120c51bb0ff35f9efd091575400a48c4f05b8ae3f246cb2e48d980ccae00"
+  },
+  {
+    "skill": "seo-insurance",
+    "path": "agents/openai.yaml",
+    "sha256": "6c43e911f8dffcc9aea0ead23049cae54b28a9ed97c48482e1386ec5527d22bc"
+  },
+  {
+    "skill": "seo-insurance",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-insurance",
+    "path": "assets/handoff.md",
+    "sha256": "6845de504600e7cade02cae28b088fb63d3c2de256827cd08ad67ac895cb05bd"
+  },
+  {
+    "skill": "seo-insurance",
+    "path": "references/sources.md",
+    "sha256": "37235cc5e5af63f44c5db2ffb4432500874e8c7c267e60dcd57ebcb107878d11"
+  },
+  {
+    "skill": "seo-local-services",
+    "path": "SKILL.md",
+    "sha256": "156786cb038a52d096c70b966238fc9aff2bae0165b51f8d0525094e844a05a3"
+  },
+  {
+    "skill": "seo-local-services",
+    "path": "agents/openai.yaml",
+    "sha256": "79042a116ec2f0f468eb155514dded96f29de7e3049ac56415e8c52d91049050"
+  },
+  {
+    "skill": "seo-local-services",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-local-services",
+    "path": "assets/handoff.md",
+    "sha256": "2bc61992e1ceda25b74b33e61bdfbd49903c637f022f3e9ef068cca205ab292b"
+  },
+  {
+    "skill": "seo-local-services",
+    "path": "references/sources.md",
+    "sha256": "af466f919bef068818d07d5c8ff32174b7119b5afff935bce4c3a039c1ac1e6b"
+  },
+  {
+    "skill": "seo-news-publishing",
+    "path": "SKILL.md",
+    "sha256": "734339854bf6eca41540f33c7225774cac3254500fd784a632547cac2c3f1ea8"
+  },
+  {
+    "skill": "seo-news-publishing",
+    "path": "agents/openai.yaml",
+    "sha256": "60a8b0338d2b53d38fbd6efcaa442240c3b4195499d1130a98da31e6ec23c333"
+  },
+  {
+    "skill": "seo-news-publishing",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-news-publishing",
+    "path": "assets/handoff.md",
+    "sha256": "9e345ace93aded2276bda6be5ccc12f31adb7db13b4f0cdcddcf29ef189d1116"
+  },
+  {
+    "skill": "seo-news-publishing",
+    "path": "references/sources.md",
+    "sha256": "279eefee6c4582728227921b7b9b38442191e07595ee80e8f090cbf5dc7f90b8"
+  },
+  {
+    "skill": "seo-b2b",
+    "path": "SKILL.md",
+    "sha256": "57485ba273abca5b061e2963c91e8790e9f87b1125b513c185b42c06e8ec9862"
+  },
+  {
+    "skill": "seo-b2b",
+    "path": "agents/openai.yaml",
+    "sha256": "ec1bacd38641ac0242105427d2211e83ca20d5094306824319d5247e00dd8b4d"
+  },
+  {
+    "skill": "seo-b2b",
+    "path": "assets/evidence.csv",
+    "sha256": "5aff4938392e0b8be7c5e9d33d916766a8925c923adeecaa5ce116dffef80606"
+  },
+  {
+    "skill": "seo-b2b",
+    "path": "assets/handoff.md",
+    "sha256": "8a1c9254082d483fd6e42c4412b79b039a0dc2dd81370e8fa4cc066257c3f888"
+  },
+  {
+    "skill": "seo-b2b",
+    "path": "references/sources.md",
+    "sha256": "fb3af26afb2785eb6b02978fbfb5c88a0f3b349ea9997b8eb359880c8617888a"
+  }
+]

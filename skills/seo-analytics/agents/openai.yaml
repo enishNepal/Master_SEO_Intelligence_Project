@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Analytics and Reporting"
+  short_description: "Evidence-led client SEO Analytics and Reporting"
+  default_prompt: "Use $seo-analytics to plan and verify an authorized client SEO task."

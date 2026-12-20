@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured Data SEO"
+  short_description: "Evidence-led client Structured Data SEO"
+  default_prompt: "Use $seo-structured-data to plan and verify an authorized client SEO task."

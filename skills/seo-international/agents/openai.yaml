@@ -1,0 +1,4 @@
+interface:
+  display_name: "International and Multilingual SEO"
+  short_description: "Evidence-led client International and Multilingual SEO"
+  default_prompt: "Use $seo-international to plan and verify an authorized client SEO task."

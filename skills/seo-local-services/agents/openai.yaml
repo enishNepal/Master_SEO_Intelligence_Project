@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Service Business SEO"
+  short_description: "Evidence-led client Local Service Business SEO"
+  default_prompt: "Use $seo-local-services to plan and verify an authorized client SEO task."
