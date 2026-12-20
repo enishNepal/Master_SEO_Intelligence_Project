@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Master SEO Intelligence & Execution Project
 Version 1.0 | 2026-12-19
 
@@ -44,3 +45,6 @@ Start with seo-master; select the relevant core specialty and the sector module,
 - [Local Service Business SEO](skills/seo-local-services/SKILL.md): Build local lead-generation SEO for home services, professional services and service-area businesses.
 - [News and Publishing SEO](skills/seo-news-publishing/SKILL.md): Optimize editorial, news, evergreen and update workflows for factual, attributable publishing.
 - [B2B Industry SEO](skills/seo-b2b/SKILL.md): Optimize complex buying journeys, solution pages, thought leadership and qualified pipeline.
+=======
+# Master_SEO_Intelligence_Project
+>>>>>>> d883fe5983b06cd50f5b0628be0b463976a0b158
